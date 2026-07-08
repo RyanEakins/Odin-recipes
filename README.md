@@ -1,1 +1,2 @@
 # Odin-recipes
+The current project is a website that consists of a main index page which will include a variety of links to a few recipes. The skills highlighted through this project include HTML and Git basics. Eventually, the project will expand to include CSS basics.
