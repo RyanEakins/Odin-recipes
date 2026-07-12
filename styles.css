@@ -1,0 +1,29 @@
+.about-title {
+    color: purple;
+    background-color: black;
+    text-align: center;
+    font-size: 48px;
+    width: 1000px;
+    padding: 20px;
+    margin-left: 224px;
+} 
+
+.pot-roast {
+    color: purple;
+    background-color: black;
+    text-align: center;
+}
+
+.pot-roast-description {
+    color: green;
+    background-color: yellow;
+    text-align: center;
+    padding: 8px;
+}
+
+.pot-roast-statement {
+    font-size: 48px;
+    font-weight: bold;
+    text-align: center;
+    padding: 8px;
+}
